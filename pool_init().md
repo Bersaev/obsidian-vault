@@ -1,0 +1,18 @@
+---
+source_file: ".claude/helpers/swarm-comms.sh"
+type: "code"
+community: "Swarm Comms Queue"
+location: "L131"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Swarm_Comms_Queue
+---
+
+# pool_init()
+
+## Connections
+- [[pool_acquire()]] - `calls` [EXTRACTED]
+- [[swarm-comms.sh]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Swarm_Comms_Queue
